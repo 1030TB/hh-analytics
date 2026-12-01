@@ -1,0 +1,5 @@
+{
+  "es": "http://localhost:9200",
+  "index": "vacancyidx",
+  "out": "report"
+}
